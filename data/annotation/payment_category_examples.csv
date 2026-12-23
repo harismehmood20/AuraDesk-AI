@@ -1,0 +1,73 @@
+instruction,category,intent,source_type
+I was charged twice for the same order.,PAYMENT,payment_issue,Synthetic example
+My debit card was charged two times for one purchase.,PAYMENT,payment_issue,Synthetic example
+I can see a duplicate charge on my bank statement.,PAYMENT,payment_issue,Synthetic example
+The payment was deducted but my order was not confirmed.,PAYMENT,payment_issue,Synthetic example
+My card was debited but the transaction failed.,PAYMENT,payment_issue,Synthetic example
+I paid for my order but the payment is still showing as pending.,PAYMENT,payment_issue,Synthetic example
+Why did the same transaction appear twice on my account?,PAYMENT,payment_issue,Synthetic example
+The amount was deducted from my account without completing checkout.,PAYMENT,payment_issue,Synthetic example
+My online payment keeps failing even though I have enough balance.,PAYMENT,payment_issue,Synthetic example
+I noticed an unexpected charge for my recent purchase.,PAYMENT,payment_issue,Synthetic example
+The payment went through but I received no confirmation.,PAYMENT,payment_issue,Synthetic example
+I was charged more than the displayed order total.,PAYMENT,payment_issue,Synthetic example
+My transaction was declined but money was still deducted.,PAYMENT,payment_issue,Synthetic example
+I need help resolving an incorrect charge on my card.,PAYMENT,payment_issue,Synthetic example
+The same purchase has been billed twice.,PAYMENT,payment_issue,Synthetic example
+Which payment methods can I use to pay for my order?,PAYMENT,check_payment_methods,Synthetic example
+Do you accept credit card payments?,PAYMENT,check_payment_methods,Synthetic example
+Can I pay using a debit card?,PAYMENT,check_payment_methods,Synthetic example
+Is online banking available as a payment option?,PAYMENT,check_payment_methods,Synthetic example
+Do you support digital wallet payments?,PAYMENT,check_payment_methods,Synthetic example
+I have two charges for a single order on my card.,PAYMENT,payment_issue,Synthetic example
+You deducted the payment twice from my account.,PAYMENT,payment_issue,Synthetic example
+My statement shows two payments for the same purchase.,PAYMENT,payment_issue,Synthetic example
+I only placed one order but received two payment deductions.,PAYMENT,payment_issue,Synthetic example
+Why was I billed twice when I purchased only one item?,PAYMENT,payment_issue,Synthetic example
+There are duplicate transactions for my recent purchase.,PAYMENT,payment_issue,Synthetic example
+The same order payment has been processed twice.,PAYMENT,payment_issue,Synthetic example
+I see two identical debits for one transaction.,PAYMENT,payment_issue,Synthetic example
+Please investigate the extra amount taken from my card.,PAYMENT,payment_issue,Synthetic example
+I was charged again even though I already paid.,PAYMENT,payment_issue,Synthetic example
+Money left my bank account but the website says payment failed.,PAYMENT,payment_issue,Synthetic example
+My order was cancelled but the payment was still taken.,PAYMENT,payment_issue,Synthetic example
+Checkout failed after my card was charged.,PAYMENT,payment_issue,Synthetic example
+The payment was successful but no order was created.,PAYMENT,payment_issue,Synthetic example
+I received a failed payment message after money was deducted.,PAYMENT,payment_issue,Synthetic example
+My bank confirms the payment but your system does not.,PAYMENT,payment_issue,Synthetic example
+The amount was taken but my shopping cart is still unpaid.,PAYMENT,payment_issue,Synthetic example
+I completed the payment but my order confirmation never arrived.,PAYMENT,payment_issue,Synthetic example
+The amount charged is different from the checkout total.,PAYMENT,payment_issue,Synthetic example
+There is an unknown transaction from your company on my card.,PAYMENT,payment_issue,Synthetic example
+I do not recognize this payment deduction.,PAYMENT,payment_issue,Synthetic example
+An incorrect amount was taken from my debit card.,PAYMENT,payment_issue,Synthetic example
+My card was charged without my approval for this purchase.,PAYMENT,payment_issue,Synthetic example
+I was charged for an order that I never submitted.,PAYMENT,payment_issue,Synthetic example
+The payment amount on my statement is incorrect.,PAYMENT,payment_issue,Synthetic example
+I noticed an extra deduction after completing my purchase.,PAYMENT,payment_issue,Synthetic example
+My payment was deducted but the transaction is still pending.,PAYMENT,payment_issue,Synthetic example
+I need assistance with an incorrect online payment.,PAYMENT,payment_issue,Synthetic example
+Can customers pay through mobile wallets?,PAYMENT,check_payment_methods,Synthetic example
+Are bank transfers accepted for purchases?,PAYMENT,check_payment_methods,Synthetic example
+My bank statement lists the same transaction twice.,PAYMENT,payment_issue,Synthetic example
+Two identical payment entries appear in my account.,PAYMENT,payment_issue,Synthetic example
+The same purchase appears twice in my transaction history.,PAYMENT,payment_issue,Synthetic example
+My card statement shows a repeated deduction.,PAYMENT,payment_issue,Synthetic example
+I see duplicate transactions for one purchase.,PAYMENT,payment_issue,Synthetic example
+There are two debit entries for a single payment.,PAYMENT,payment_issue,Synthetic example
+My account balance was reduced twice for one order.,PAYMENT,payment_issue,Synthetic example
+The bank record shows that I paid for this order two times.,PAYMENT,payment_issue,Synthetic example
+One purchase has been recorded as two separate payments.,PAYMENT,payment_issue,Synthetic example
+I noticed the same payment reference appearing twice.,PAYMENT,payment_issue,Synthetic example
+I authorized one card payment but my bank shows a second payment.,PAYMENT,payment_issue,Synthetic example
+I approved one purchase but two payments appear in my account.,PAYMENT,payment_issue,Synthetic example
+"My card was charged once, but another payment was recorded.",PAYMENT,payment_issue,Synthetic example
+I only made one payment and cannot explain the additional deduction.,PAYMENT,payment_issue,Synthetic example
+Why is another payment showing after I completed my purchase?,PAYMENT,payment_issue,Synthetic example
+My payment history contains an extra entry for the same order.,PAYMENT,payment_issue,Synthetic example
+I can see an additional debit for a purchase I paid for already.,PAYMENT,payment_issue,Synthetic example
+The transaction record shows an extra payment for my order.,PAYMENT,payment_issue,Synthetic example
+My bank account displays another payment for the same checkout.,PAYMENT,payment_issue,Synthetic example
+One order has two payment records even though I paid once.,PAYMENT,payment_issue,Synthetic example
+An unexpected second payment appears in my transaction history.,PAYMENT,payment_issue,Synthetic example
+I noticed an extra card transaction for a purchase I made.,PAYMENT,payment_issue,Synthetic example
